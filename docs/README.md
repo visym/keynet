@@ -12,6 +12,11 @@ Modern cameras are not designed with computer vision or machine learning as the 
 
 These images contain a secret message.  [We have released](https://github.com/visym/keynet/blob/master/demo/challenge.ipynb) the first of these images with the paired keynet to challenge the research community to discover a weakness in semantic security of our proposed approach.  Good luck!
 
+## Challenge Update (2026)
+
+Cryptanalysis using a frontier AI model from Anthropic [has identified the following attacks on the keynet challenge problem](https://github.com/visym/keynet_challenge/keynet_attack.py).  This challenge is now concluded as solved and the challenge code and models have been [released](https://github.com/visym/keynet_challenge/).
+
+
 ## Citation
 
 **Key-Nets: Optical Transformation Convolutional Networks for Privacy Preserving Vision Sensors**  
